@@ -50,4 +50,5 @@
   - `Fxx`: Set song speed or BPM. Values `01` to `1F` adjust speed, `20` to `FF` set BPM.
 # Useful resources
 How to export samples to MOD file: [https://www.youtube.com/watch?v=HDHFVjeBSmk&pp=ygUYcHJvdHJhY2tlciBhbWlnYSBzYW1wbGVz](https://www.youtube.com/watch?v=HDHFVjeBSmk&pp=ygUYcHJvdHJhY2tlciBhbWlnYSBzYW1wbGVz)
+
 ProTracker note frequencies (PAL): [https://16-bits.org/ptfreq.php](https://16-bits.org/ptfreq.php)
