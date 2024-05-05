@@ -1,5 +1,3 @@
-# NIBBLE8 API Reference
-
 ## Buttons constants for btn and btnp
 | Keyboard Key   | Value | Description           |
 |----------------|-------|-----------------------|
