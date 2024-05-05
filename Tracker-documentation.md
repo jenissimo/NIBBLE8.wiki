@@ -1,0 +1,53 @@
+# Tracker Commands Manual
+- **0xy Arpeggio**
+  - `0`: Arpeggio
+  - `x`: semitone offset
+  - `y`: semitone offset
+- **1xx Portamento Up**
+  - `1xx`: Slide note pitch up at `xx` speed
+- **2xx Portamento Down**
+  - `2xx`: Slide note pitch down at `xx` speed
+- **3xx Portamento to Note**
+  - `3xx`: Slide note pitch to match the pitch of another note at `xx` speed
+- **4xy Vibrato**
+  - `4xy`: Apply vibrato with `x` speed and `y` depth
+- **5xy Portamento to Note with Volume Slide**
+  - `5xy`: Combine portamento to a note (`x`) and volume slide (`y`)
+- **6xy Vibrato with Volume Slide**
+  - `6xy`: Combine vibrato (`x`) and volume slide (`y`)
+- **7xy Tremolo**
+  - `7xy`: Apply tremolo with `x` speed and `y` depth
+- **8xx Set Note Panning Position**
+  - `8xx`: Set the stereo panning of a note from left (`00`) to right (`FF`)
+- **9xx Sample Offset**
+  - `9xx`: Start playing a sample from the offset `xx`
+- **Axy Volume Slide**
+  - `Axy`: Slide volume up (`x`) or down (`y`)
+- **Bxx Jump to Order**
+  - `Bxx`: Jump to the song position `xx`
+- **Cxx Set Note Volume**
+  - `Cxx`: Set the volume of a note (`00` to `40`)
+- **Dxx Pattern Break**
+  - `Dxx`: Jump to row `xx` in the next pattern
+- **Exy Subcommands:**
+  - `E0x`: Toggle Amiga LED filter
+  - `E1x`: Fine portamento up
+  - `E2x`: Fine portamento down
+  - `E3x`: Glissando control
+  - `E4x`: Vibrato control
+  - `E5x`: Set note fine-tune
+  - `E6x`: Pattern loop
+  - `E7x`: Tremolo control
+  - `E8x`: Set note panning position
+  - `E9x`: Re-trigger note
+  - `EAx`: Fine volume slide up
+  - `EBx`: Fine volume slide down
+  - `ECx`: Note cut
+  - `EDx`: Note delay
+  - `EEx`: Pattern delay
+  - `EFx`: Funk it! (Not implemented)
+- **Fxx Set Song Speed/BPM**
+  - `Fxx`: Set song speed or BPM. Values `01` to `1F` adjust speed, `20` to `FF` set BPM.
+# Useful resources
+How to export samples to MOD file: [https://www.youtube.com/watch?v=HDHFVjeBSmk&pp=ygUYcHJvdHJhY2tlciBhbWlnYSBzYW1wbGVz](https://www.youtube.com/watch?v=HDHFVjeBSmk&pp=ygUYcHJvdHJhY2tlciBhbWlnYSBzYW1wbGVz)
+ProTracker note frequencies (PAL): [https://16-bits.org/ptfreq.php](https://16-bits.org/ptfreq.php)
