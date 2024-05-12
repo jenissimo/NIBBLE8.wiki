@@ -1,3 +1,5 @@
+# NIBBLE8 API Reference
+
 ## Buttons constants for btn and btnp
 | Keyboard Key   | Value | Description           |
 |----------------|-------|-----------------------|
@@ -60,6 +62,10 @@
 - `map(celx, cely, sx, sy, celw, celh, [layer]):` Draw a map section.
 - `mget(x, y):` Get a map value.
 - `mset(x, y, v):` Set a map value.
+
+## Sound Functions
+- `sfx(n, [offset], [length]):` Plays a sound effect (SFX) by `n` pattern
+- `music(n, [length]):` Plays a music starting at `n` pattern
 
 ## Utility Functions
 
